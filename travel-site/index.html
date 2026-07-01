@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel — No matter where you're going to, we'll take you there</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Volkhov:wght@400;700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Manrope:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ HEADER / HERO ============ -->
+<header class="hero">
+  <img src="assets/hero-bg.png" alt="" class="hero__bg">
+
+  <nav class="navbar">
+    <a href="#" class="logo">
+      Travel
+      <svg class="logo__arrow" viewBox="0 0 96 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M2 20C20 2 60 2 92 14M92 14L78 10M92 14L86 22" stroke="#DF6951" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+
+    <ul class="navlinks">
+      <li><a href="#" class="active">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li class="has-dropdown">
+        <a href="#">Services <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <ul class="dropdown">
+          <li><a href="#">Honeymoon Packages</a></li>
+          <li><a href="#">Tours Packages</a></li>
+          <li><a href="#">Musical Events</a></li>
+          <li><a href="#">Build Package</a></li>
+        </ul>
+      </li>
+      <li><a href="#">Upcomming Packages</a></li>
+    </ul>
+
+    <a href="#" class="btn btn--primary">Get in Touch</a>
+  </nav>
+
+  <div class="hero__content">
+    <span class="hero__mark" aria-hidden="true">
+      <svg width="79" height="16" viewBox="0 0 79 16" fill="none"><path d="M2 8C7 2 12 14 17 8C22 2 27 14 32 8C37 2 42 14 47 8C52 2 57 14 62 8C67 2 72 14 77 8" stroke="#DF6951" stroke-width="4" stroke-linecap="round"/></svg>
+    </span>
+    <h1>No matter where you're going to, we'll take you there</h1>
+
+    <div class="search-bar">
+      <div class="search-field">
+        <span class="search-label">Where to?</span>
+      </div>
+      <span class="search-divider"></span>
+      <div class="search-field">
+        <span class="search-label">Travel Type</span>
+        <svg width="12" height="6" viewBox="0 0 12 6" fill="none"><path d="M1 1L6 5L11 1" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <span class="search-divider"></span>
+      <div class="search-field">
+        <span class="search-label">Duration</span>
+        <svg width="12" height="6" viewBox="0 0 12 6" fill="none"><path d="M1 1L6 5L11 1" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <button class="btn btn--primary search-submit">Submit</button>
+    </div>
+
+    <div class="clients">
+      <div class="clients__avatars">
+        <img src="assets/avatar-1.png" alt="">
+        <img src="assets/avatar-2.png" alt="">
+        <img src="assets/avatar-3.png" alt="">
+        <img src="assets/avatar-4.png" alt="">
+        <img src="assets/avatar-5.png" alt="">
+        <span class="clients__more">+</span>
+      </div>
+      <p>2,500 people booked Tommorowland Event in last 24 hours</p>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <span class="scroll-indicator__ring scroll-indicator__ring--outer"></span>
+    <span class="scroll-indicator__ring scroll-indicator__ring--inner"></span>
+    <span class="scroll-indicator__label">Scroll</span>
+  </div>
+
+  <div class="hero__dots">
+    <span class="dot dot--active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+</header>
+
+<!-- ============ PARTNER LOGOS ============ -->
+<section class="partners">
+  <div class="partners__logo partners__logo--emirates">
+    <span class="fly">Fly</span><span class="emirates">Emirates</span>
+  </div>
+  <div class="partners__logo partners__logo--trivago">trivago</div>
+  <div class="partners__logo partners__logo--airbnb">
+    <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><path d="M16 3C13 8 6 17 6 22a10 10 0 0020 0c0-5-7-14-10-19z" stroke="currentColor" stroke-width="1.6"/></svg>
+    airbnb
+  </div>
+  <div class="partners__logo partners__logo--turkish">
+    <span>TURKISH<br>AIRLINES</span>
+    <svg width="34" height="34" viewBox="0 0 34 34" fill="none"><circle cx="17" cy="17" r="16" stroke="currentColor" stroke-width="1.4"/><path d="M8 20c4 3 14 3 18 0" stroke="currentColor" stroke-width="1.4"/></svg>
+  </div>
+  <div class="partners__logo partners__logo--swiss">
+    <span class="swiss-cross">+</span> SWISS
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="services section">
+  <div class="section-heading">
+    <span class="eyebrow">Category</span>
+    <h2>We Offer Best Services</h2>
+  </div>
+
+  <div class="services__grid">
+    <div class="service-card">
+      <img src="assets/icon-guided-tours.png" alt="" class="service-card__icon">
+      <h3>Guided Tours</h3>
+      <p>sunt qui repellat saepe quo velit aperiam id aliquam placeat.</p>
+    </div>
+
+    <div class="service-card service-card--active">
+      <div class="service-card__blob"></div>
+      <img src="assets/icon-flights.png" alt="" class="service-card__icon">
+      <h3>Best Flights Options</h3>
+      <p>sunt qui repellat saepe quo velit aperiam id aliquam placeat.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="assets/icon-religious.png" alt="" class="service-card__icon">
+      <h3>Religious Tours</h3>
+      <p>sunt qui repellat saepe quo velit aperiam id aliquam placeat.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="assets/icon-medical.png" alt="" class="service-card__icon">
+      <h3>Medical insurance</h3>
+      <p>sunt qui repellat saepe quo velit aperiam id aliquam placeat.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HONEYMOON SPECIALS ============ -->
+<section class="honeymoon section">
+  <div class="honeymoon__art">
+    <span class="honeymoon__watermark">Honeymoon Packages</span>
+    <img src="assets/honeymoon-circle-1.png" alt="" class="honeymoon__circle honeymoon__circle--1">
+    <img src="assets/honeymoon-circle-3.png" alt="" class="honeymoon__circle honeymoon__circle--3">
+    <img src="assets/honeymoon-circle-2.png" alt="" class="honeymoon__circle honeymoon__circle--2">
+    <div class="arch-frame">
+      <img src="assets/arch-photo-1.png" alt="Couple embracing on the beach">
+    </div>
+  </div>
+
+  <div class="honeymoon__content">
+    <span class="eyebrow">Honeymoon Specials</span>
+    <h2>Our Romantic Tropical Destinations</h2>
+    <p>Et labore harum non nobis ipsum eum molestias mollitia et corporis praesentium a laudantium internos. Non quis eius quo eligendi corrupti et fugiat nulla qui soluta recusandae in maxime quasi aut ducimus illum aut optio quibusdam!</p>
+    <a href="#" class="btn btn--primary">View Packages</a>
+  </div>
+</section>
+
+<!-- ============ RESORT BOOKINGS ============ -->
+<section class="resort section">
+  <div class="resort__content">
+    <span class="eyebrow">Fast &amp; Easy</span>
+    <h2>Get Your Favourite Resort Bookings</h2>
+
+    <ul class="steps">
+      <li>
+        <span class="steps__icon steps__icon--yellow">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M3 11l16-7-6 16-3-6-7-3z" fill="#fff"/></svg>
+        </span>
+        <div>
+          <h4>Choose Destination</h4>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Urna, tortor tempus.</p>
+        </div>
+      </li>
+      <li>
+        <span class="steps__icon steps__icon--orange">
+          <svg width="22" height="18" viewBox="0 0 22 18" fill="none"><path d="M2 9c2-4 6-7 9-7s7 3 9 7-6 7-9 7-8-3-9-7z" fill="#fff"/></svg>
+        </span>
+        <div>
+          <h4>Check Availability</h4>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Urna, tortor tempus.</p>
+        </div>
+      </li>
+      <li>
+        <span class="steps__icon steps__icon--teal">
+          <svg width="20" height="16" viewBox="0 0 20 16" fill="none"><path d="M2 12l1-6a2 2 0 012-2h10a2 2 0 012 2l1 6M2 12h16M5 12v2M15 12v2" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </span>
+        <div>
+          <h4>Let&rsquo;s Go</h4>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Urna, tortor tempus.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <div class="resort__art">
+    <img src="assets/resort-plane.png" alt="" class="resort__plane">
+    <div class="resort-card">
+      <img src="assets/resort-hawaii.png" alt="Trip to Hawaii" class="resort-card__photo">
+      <div class="resort-card__body">
+        <h4>Trip to Hawaii</h4>
+        <p class="resort-card__meta">14-29 June <span>|</span> by JR Martinax</p>
+        <div class="resort-card__tags">
+          <span class="tag-icon">🍃</span><span class="tag-icon">🗺️</span><span class="tag-icon">📍</span>
+        </div>
+        <div class="resort-card__footer">
+          <span>🏢 60 people are interested</span>
+          <span class="heart">♥</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ongoing-card">
+      <img src="assets/resort-avatar.png" alt="" class="ongoing-card__avatar">
+      <div class="ongoing-card__body">
+        <span class="ongoing-card__tag">Ongoing</span>
+        <h5>Trip to rome</h5>
+        <div class="ongoing-card__bar"><span style="width:47%"></span></div>
+        <span class="ongoing-card__pct">40% completed</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AMAZING BANNER ============ -->
+<section class="banner banner--statue">
+  <img src="assets/statue-banner.png" alt="Statue of Liberty" class="banner__bg">
+  <div class="banner__text">
+    <h2>Let&rsquo;s Make Your <br>Next Holiday <span class="underline-word">Amazing</span></h2>
+  </div>
+</section>
+
+<!-- ============ EUROPE SIGHTSEEING ============ -->
+<section class="europe section">
+  <div class="europe__content">
+    <span class="eyebrow">Promotion</span>
+    <h2>We Provide You Best Europe Sightseeing Tours</h2>
+    <p>Et labore harum non nobis ipsum eum molestias mollitia et corporis praesentium a laudantium internos. Non quis eius quo eligendi corrupti et fugiat nulla qui soluta recusandae in maxime quasi aut ducimus illum aut optio quibusdam!</p>
+    <a href="#" class="btn btn--primary">View Packages</a>
+
+    <div class="europe__thumbs">
+      <div class="thumb"><img src="assets/thumb-bigben.png" alt="Big Ben, London"><span class="price-pill">$700</span></div>
+      <div class="thumb"><img src="assets/thumb-lake.png" alt="Sunset lake"><span class="price-pill">$800</span></div>
+      <div class="thumb"><img src="assets/thumb-colosseum.png" alt="Colosseum, Rome"><span class="price-pill">$500</span></div>
+      <div class="thumb"><img src="assets/thumb-cathedral.png" alt="Cathedral"><span class="price-pill">$400</span></div>
+    </div>
+  </div>
+
+  <div class="europe__art">
+    <span class="europe__watermark">Breath Taking Viewes</span>
+    <div class="arch-frame arch-frame--tall">
+      <img src="assets/arch-photo-2.png" alt="Eiffel Tower">
+    </div>
+  </div>
+
+<!-- ============ TRENDING PACKAGES ============ -->
+<section class="packages section">
+  <div class="section-heading">
+    <span class="eyebrow">Trendy</span>
+    <h2>Our Trending Tour Packages</h2>
+  </div>
+
+  <div class="packages__grid">
+    <article class="package-card">
+      <div class="package-card__media">
+        <img src="assets/package-switzerland.png" alt="Switzerland">
+        <img src="assets/flag-switzerland.png" alt="" class="package-card__flag">
+      </div>
+      <div class="package-card__meta">
+        <span>📅 8 Days</span>
+        <span>🧑 25 People Going</span>
+      </div>
+      <div class="package-card__title">
+        <h3>Switzerland</h3>
+        <span class="stars">★★★★★</span>
+      </div>
+      <p class="package-card__location">📍 Europe</p>
+      <p class="package-card__price"><strong>1,000 $</strong> <del>1,200 $</del></p>
+      <p class="package-card__desc">Nam exercitationem commodi et ducimus quia in dolore animi sit mollitia amet id quod eligendi. Et labore harum non nobis ipsum eum molestias mollitia et corporis praesentium a laudantium internos.</p>
+      <a href="#" class="btn btn--primary btn--sm">Explore Now</a>
+    </article>
+
+    <article class="package-card">
+      <div class="package-card__media">
+        <img src="assets/package-amazon.png" alt="Amazon rainforest">
+        <img src="assets/flag-amazon.png" alt="" class="package-card__flag">
+      </div>
+      <div class="package-card__meta">
+        <span>📅 8 Days</span>
+        <span>🧑 30 People Going</span>
+      </div>
+      <div class="package-card__title">
+        <h3>Amazon</h3>
+        <span class="stars">★★★★★</span>
+      </div>
+      <p class="package-card__location">📍 Brazil</p>
+      <p class="package-card__price"><strong>1,223 $</strong> <del>1,200 $</del></p>
+      <p class="package-card__desc">Nam exercitationem commodi et ducimus quia in dolore animi sit mollitia amet id quod eligendi. Et labore harum non nobis ipsum eum molestias mollitia et corporis praesentium a laudantium internos.</p>
+      <a href="#" class="btn btn--primary btn--sm">Explore Now</a>
+    </article>
+
+    <article class="package-card">
+      <div class="package-card__media">
+        <img src="assets/package-giza.png" alt="Giza pyramids">
+        <img src="assets/flag-giza.png" alt="" class="package-card__flag">
+      </div>
+      <div class="package-card__meta">
+        <span>📅 8 Days</span>
+        <span>🧑 155 People Going</span>
+      </div>
+      <div class="package-card__title">
+        <h3>Giza</h3>
+        <span class="stars">★★★★★</span>
+      </div>
+      <p class="package-card__location">📍 Egypt</p>
+      <p class="package-card__price"><strong>1,200 $</strong> <del>1,200 $</del></p>
+      <p class="package-card__desc">Nam exercitationem commodi et ducimus quia in dolore animi sit mollitia amet id quod eligendi. Et labore harum non nobis ipsum eum molestias mollitia et corporis praesentium a laudantium internos.</p>
+      <a href="#" class="btn btn--primary btn--sm">Explore Now</a>
+    </article>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="testimonials">
+  <span class="deco-shell" aria-hidden="true">
+    <svg viewBox="0 0 120 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M60 10C90 10 112 42 112 68c0 14-11 22-22 18-6-2-9-8-9-8s-3 10-13 10-13-10-13-10-3 8-9 8c-11 0-24-6-24-20C22 42 30 10 60 10z" fill="#F1E9DD" stroke="#E4D5BE" stroke-width="1.5"/>
+      <path d="M60 18v66M60 18c-8 12-8 32 0 66M60 18c8 12 8 32 0 66M45 28c-6 14-6 40 3 56M75 28c6 14 6 40-3 56" stroke="#E4D5BE" stroke-width="1.2"/>
+    </svg>
+  </span>
+
+  <span class="deco-polaroids" aria-hidden="true">
+    <span class="deco-polaroid deco-polaroid--back">
+      <img src="assets/arch-photo-1.png" alt="">
+    </span>
+    <span class="deco-polaroid deco-polaroid--front">
+      <img src="assets/thumb-lake.png" alt="">
+    </span>
+  </span>
+
+  <div class="section-heading">
+    <span class="eyebrow">Promotion</span>
+    <h2>See What Our Clients Say About Us</h2>
+  </div>
+
+  <div class="testimonial-slider">
+    <button class="slider-arrow" aria-label="Previous">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M14 8H2M2 8l5-5M2 8l5 5" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+    <div class="testimonial-card">
+      <img src="assets/testimonial-avatar.png" alt="Christine Beckam" class="testimonial-card__avatar">
+      <img src="assets/quote-icon.png" alt="" class="testimonial-card__quote">
+      <p>Vel officiis dolor ea illo aut eligendi ullam non laudantium magnam et recusandae molestiae sit iure unde aut voluptate quaerat. Id sunt provident quo possimus impedit vel doloremque obcaecati qui ullam consectetur et ipsum omnis.</p>
+      <h5>Christine Beckam - Designer</h5>
+    </div>
+
+    <button class="slider-arrow" aria-label="Next">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 8h12M9 3l5 5-5 5" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+
+  <div class="dots">
+    <span class="dot"></span><span class="dot dot--active"></span><span class="dot"></span>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <img src="assets/footer-map.png" alt="" class="footer__deco">
+  <img src="assets/travel-concepts.png" alt="" class="footer__concepts">
+
+  <div class="footer__top">
+    <div class="footer__brand">
+      <a href="#" class="logo logo--dark">
+        Travel
+        <svg class="logo__arrow" viewBox="0 0 96 24" fill="none"><path d="M2 20C20 2 60 2 92 14M92 14L78 10M92 14L86 22" stroke="#DF6951" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <p>Travel helps companies manage payments easily.</p>
+      <div class="footer__social">
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="Messenger">✉</a>
+        <a href="#" aria-label="Twitter">🐦</a>
+        <a href="#" aria-label="Twoo">∞</a>
+      </div>
+    </div>
+
+    <nav class="footer__col">
+      <h4>Company</h4>
+      <a href="#">About Us</a>
+      <a href="#">Careers</a>
+      <a href="#">Blog</a>
+      <a href="#">Pricing</a>
+    </nav>
+
+    <nav class="footer__col">
+      <h4>Destinations</h4>
+      <a href="#">Maldives</a>
+      <a href="#">Los Angelas</a>
+      <a href="#">Las Vegas</a>
+      <a href="#">Torronto</a>
+    </nav>
+
+    <div class="footer__newsletter">
+      <h4>Join Our Newsletter</h4>
+      <form class="newsletter-form" onsubmit="return false;">
+        <input type="email" placeholder="Your email address" required>
+        <button type="submit" class="btn btn--primary">Subscribe</button>
+      </form>
+      <p class="footer__note">* Will send you weekly updates for your better tour packages.</p>
+    </div>
+  </div>
+
+  <hr>
+  <p class="footer__copy">Copyright @ me 2022. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
